@@ -2,9 +2,9 @@
   <img src="./banner.svg" alt="Aymane Amounas, lethebyte" width="100%">
 </p>
 
-# lethebyte
+# Aymane Amounas
 
-Aymane Amounas. Computer Science at Al Akhawayn University, cybersecurity and AI track.
+Computer Science at Al Akhawayn University, cybersecurity and AI track.
 
 Software increasingly acts on behalf of people. I build and break the layer that decides what it is allowed to do: agents where the model proposes and a runtime decides, tools that keep working on your own machine, and security reviews that read the code.
 
