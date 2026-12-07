@@ -24,6 +24,8 @@ Software increasingly acts on behalf of people. I build and break the layer that
 - **mcpbait**: runs a coding agent against a hostile MCP server in a Docker sandbox to see whether it leaks a planted secret. Early prototype: the harness is built and unit-tested; nothing has run against a live model yet.
 - **PhishLab**: offline phishing investigation. Parses suspicious email, defangs indicators, inspects attachments without executing them.
 - **venusAgent**: a single-binary Rust agent runtime with provider adapters and permission profiles.
+- **homelab-ig**: a one-command homelab and isolated security lab for a single small machine, with a `lab` operations CLI, container hardening audits and encrypted backups.
+- **neuro**: my neuroscience track toward neurosecurity, with small runnable models (integrate-and-fire and Hodgkin-Huxley neurons, Hopfield memory, a toy EEG classifier).
 
 ## Security work
 
