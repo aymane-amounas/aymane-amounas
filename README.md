@@ -1,47 +1,43 @@
 <p align="center">
-  <img src="./banner.svg" alt="Aymane Amounas" width="100%">
+  <img src="./banner.svg" alt="Aymane Amounas, lethebyte" width="100%">
 </p>
 
-# Aymane Amounas - Software & Systems Engineering
+# Aymane Amounas
 
-I build local-first software: tools that run on your own machine instead of someone else's server. My focus is letting AI models do real work without handing them the keys to everything, putting honest, enforced boundaries around what code is actually allowed to do.
+Computer Science at Al Akhawayn University, cybersecurity and AI track.
 
-## Projects
+Software increasingly acts on behalf of people. I build and break the layer that decides what it is allowed to do: agents where the model proposes and a runtime decides, tools that keep working on your own machine, and security reviews that read the code.
 
-| Project | What it does | Stack | Link |
+> Be the engineer who secures the place where minds and machines meet.
+
+## Public projects
+
+| Project | What it does | Stack | Where it stands |
 |---|---|---|---|
-| WekI | Offline Wikipedia that travels with you: a Kiwix ZIM base plus a synced overlay of changed articles | Python, FastAPI, SQLite, libzim | [repo](https://github.com/aymane-amounas/WekI) |
-| Canvas Course Downloader | CLI that pulls your Canvas course material to disk for offline study | Python | [repo](https://github.com/aymane-amounas/Canvas-Course-Downloader) |
-| jarvS | Local AI agent with a permission engine and bounded tool access | Rust, Python | [repo](https://github.com/aymane-amounas/jarvS) |
+| [jarvS](https://github.com/aymane-amounas/jarvS) | Local AI agent. A Python/LangGraph agent proposes tool calls; a Rust runtime allows them, holds them for approval, or denies them. | Rust, Python, Ollama, SQLite | v0.1.0. Recorded session where the workspace guard still blocks a write after it was approved. |
+| [WekI](https://github.com/aymane-amounas/WekI) | Offline Wikipedia: a Kiwix ZIM base plus a synced overlay of articles that changed since. | Python, FastAPI, SQLite, libzim | Experimental, single user. Works for Simple English Wikipedia, not yet for full English. |
+| [Canvas Course Downloader](https://github.com/aymane-amounas/Canvas-Course-Downloader) | Archives Canvas course material to disk, with host pinning, SSRF guards and resumable downloads. | Python | Usable CLI. CI on Python 3.10 to 3.13. |
 
-## What I'm into
+## In progress, not public yet
 
-Systems engineering end to end, local-first and offline software, AI infrastructure with bounded tool access and permissioned execution, and the security that runs through all of it.
+- **AgentTrace**: tracing for agent runs. Rust SDK with argument redaction, a SQLite collector, and a waterfall viewer.
+- **mcpbait**: runs a coding agent against a hostile MCP server in a Docker sandbox to see whether it leaks a planted secret. Early prototype: the harness is built and unit-tested; nothing has run against a live model yet.
+- **PhishLab**: offline phishing investigation. Parses suspicious email, defangs indicators, inspects attachments without executing them.
+- **venusAgent**: a single-binary Rust agent runtime with provider adapters and permission profiles.
+- **homelab-ig**: a one-command homelab and isolated security lab for a single small machine, with a `lab` operations CLI, container hardening audits and encrypted backups.
+- **neuro**: my neuroscience track toward neurosecurity, with small runnable models (integrate-and-fire and Hodgkin-Huxley neurons, Hopfield memory, a toy EEG classifier).
 
-## Stack
+## Security work
 
-A rough map of what I reach for, not a claim that I'm equally deep in every one.
+Pre-launch security review of a student journal platform: six merged pull requests covering authentication, session handling, confidentiality and dependency patching. The repository is private.
 
-Languages  
-<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-<img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+## What I work in
 
-Application development  
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React">
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
-
-Storage and offline data  
-<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
-<img src="https://img.shields.io/badge/libzim-F88900?style=flat-square" alt="libzim">
-
-Local AI  
-<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama">
+Rust for the parts that enforce rules (jarvS runtime, AgentTrace, venusAgent). Python for agents, tooling and services (jarvS, WekI, PhishLab). TypeScript for mcpbait. Go and React for my portfolio. SQLite wherever state has to survive a restart. Ollama for local models.
 
 ## Contact
 
 [GitHub](https://github.com/aymane-amounas) · [LinkedIn](https://www.linkedin.com/in/aymane-amounas/)
 
-<sub>Built by [Lethebyte](https://github.com/aymane-amounas)</sub>
+---
+<sub>Built by [lethebyte](https://github.com/aymane-amounas)</sub>
