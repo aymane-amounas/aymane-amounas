@@ -21,6 +21,6 @@ I also did a security review of a student journal platform: login, sessions, rev
 |---|---|
 | Me | [LinkedIn](https://www.linkedin.com/in/aymane-amounas), [YouTube](https://www.youtube.com/@amounas.mp4), [Instagram](https://www.instagram.com/amounas.mp4) |
 | organization, Lethebyte | [X](https://x.com/lethebyte), [Instagram](https://www.instagram.com/lethebyte) |
-
+|---|---|
 ---
 <sub>Built by [lethebyte](https://github.com/aymane-amounas)</sub>
