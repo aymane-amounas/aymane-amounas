@@ -25,14 +25,14 @@
   <rect x="0.5" y="0.5" width="1199" height="299" fill="none" stroke="#1f2630" stroke-width="1"/>
 
   <!-- top meta line -->
-  <text x="60" y="66" fill="#3fb950" font-size="15" letter-spacing="3">// software &amp; systems engineering · location: anywhere</text>
+  <text x="60" y="66" fill="#3fb950" font-size="15" letter-spacing="3">// software &amp; systems engineering   location: anywhere</text>
 
   <!-- name -->
   <text x="58" y="158" fill="url(#fade)" font-size="92" font-weight="700" letter-spacing="2">AYMANE</text>
   <text x="840" y="158" fill="#2d3340" font-size="92" font-weight="700" letter-spacing="2">_</text>
 
   <!-- tagline -->
-  <text x="62" y="200" fill="#8b949e" font-size="20" letter-spacing="4">software · systems · security · ai · neurotech</text>
+  <text x="62" y="200" fill="#8b949e" font-size="20" letter-spacing="4">software   systems   security   ai   neurotech</text>
 
   <!-- terminal prompt (static) -->
   <text x="62" y="252" font-size="18"><tspan fill="#3fb950">lethebyte@kali</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#8b949e">$ </tspan></text>
