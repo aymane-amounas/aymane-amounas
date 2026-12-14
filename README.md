@@ -14,14 +14,13 @@ Most of what I build comes back to one question: when software acts for you, who
 
 Still private while I work on them: an agent run tracer (AgentTrace), a phishing investigation tool (PhishLab), a trap for testing agents against hostile MCP servers (mcpbait), and small neuroscience models.
 
-I also did a security review of a student journal platform: six merged pull requests on login, sessions, reviewer confidentiality and dependencies.
+I also did a security review of a student journal platform: login, sessions, reviewer confidentiality and dependencies.
 
 ## Find me
 
-| | |
 |---|---|
-| Me and the journey | [LinkedIn](https://www.linkedin.com/in/aymane-amounas), [YouTube](https://www.youtube.com/@amounas.mp4), [Instagram](https://www.instagram.com/amounas.mp4) |
-| Technical work, as Lethebyte | [X](https://x.com/lethebyte), [Instagram](https://www.instagram.com/lethebyte) |
+| Me | [LinkedIn](https://www.linkedin.com/in/aymane-amounas), [YouTube](https://www.youtube.com/@amounas.mp4), [Instagram](https://www.instagram.com/amounas.mp4) |
+| organization, Lethebyte | [X](https://x.com/lethebyte), [Instagram](https://www.instagram.com/lethebyte) |
 
 ---
 <sub>Built by [lethebyte](https://github.com/aymane-amounas)</sub>
