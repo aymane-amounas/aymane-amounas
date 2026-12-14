@@ -4,7 +4,7 @@
 
 # Aymane Amounas
 
-Computer Science at Al Akhawayn University, cybersecurity and AI track.
+I'm a Computer Science student at Al Akhawayn University, on the cybersecurity and AI track, learning software engineering by building real projects.
 
 Software increasingly acts on behalf of people. I build and break the layer that decides what it is allowed to do: agents where the model proposes and a runtime decides, tools that keep working on your own machine, and security reviews that read the code.
 
@@ -35,9 +35,12 @@ Pre-launch security review of a student journal platform: six merged pull reques
 
 Rust for the parts that enforce rules (jarvS runtime, AgentTrace, venusAgent). Python for agents, tooling and services (jarvS, WekI, PhishLab). TypeScript for mcpbait. Go and React for my portfolio. SQLite wherever state has to survive a restart. Ollama for local models.
 
-## Contact
+## Find me
 
-[GitHub](https://github.com/aymane-amounas) · [LinkedIn](https://www.linkedin.com/in/aymane-amounas/)
+| Who | Where |
+|---|---|
+| Aymane, the person and the journey | [LinkedIn](https://www.linkedin.com/in/aymane-amounas), [YouTube](https://www.youtube.com/@amounas.mp4), [Instagram](https://www.instagram.com/amounas.mp4) |
+| Lethebyte, the technical work | [X](https://x.com/lethebyte), [Instagram](https://www.instagram.com/lethebyte) |
 
 ---
 <sub>Built by [lethebyte](https://github.com/aymane-amounas)</sub>
