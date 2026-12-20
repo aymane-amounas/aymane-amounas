@@ -10,7 +10,7 @@ Most of what I build comes back to one question: when software acts for you, who
 |---|---|---|
 | [jarvS](https://github.com/aymane-amounas/jarvS) | Local AI agent. The model proposes an action and a Rust runtime allows it, holds it or denies it. Early release. | Rust, Python, Ollama, SQLite |
 | [WekI](https://github.com/aymane-amounas/WekI) | Offline Wikipedia that fetches newer articles when you're back online. Works for Simple English so far. | Python, SQLite, libzim |
-| [Canvas Course Downloader](https://github.com/aymane-amounas/Canvas-Course-Downloader) | Saves your Canvas courses to folders you can read offline. | Python |
+| [Canvas Course Downloader](https://github.com/aymane-amounas/Canvas-Course-Downloader) | Keeps the courses you export from Canvas in one folder, ready to read offline. No login or token. | Python |
 
 Still private while I work on them: an agent run tracer (AgentTrace), a phishing investigation tool (PhishLab), a trap for testing agents against hostile MCP servers (mcpbait), and small neuroscience models.
 
